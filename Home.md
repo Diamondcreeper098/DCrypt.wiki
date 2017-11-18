@@ -1,4 +1,4 @@
-**Welcome to the DCrypt wiki!**
+**Welcome to the DCrypt wiki! + This library cannot Encrypt files**
 Be sure to download library first
 
 go in tutorial page for tutorals
